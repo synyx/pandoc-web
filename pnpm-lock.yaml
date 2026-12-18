@@ -192,8 +192,8 @@ importers:
         specifier: 7.4.47
         version: 7.4.47
       pandoc-wasm:
-        specifier: 1.1.0
-        version: 1.1.0(patch_hash=0e5ea8df499d47dc0d0fa098261d00f34fc66cacc1a382ef9355971fa8ae38fe)
+        specifier: 1.2.0
+        version: 1.2.0(patch_hash=0e5ea8df499d47dc0d0fa098261d00f34fc66cacc1a382ef9355971fa8ae38fe)
       roboto-fontface:
         specifier: 0.10.0
         version: 0.10.0
@@ -659,8 +659,8 @@ packages:
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0, npm: '>= 10'}
     hasBin: true
 
-  pandoc-wasm@1.1.0:
-    resolution: {integrity: sha512-IoWBsC/cbSZe71rcRtxXUxG+Auf8aGDHKYOQZA6OdwmUL2xdpQaqrSGhPa+6zfLdSar7cnyAmTWt6KU9n5kBjQ==}
+  pandoc-wasm@1.2.0:
+    resolution: {integrity: sha512-4ptkeLBOuOnXiVwXIx7CJsapvMO5bVNiOcFts9qBTu/21HwANgk8IQaODd4t6h1Gsq0bibD9J4MqHbaRwc3XuQ==}
 
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
@@ -1158,7 +1158,7 @@ snapshots:
       shell-quote: 1.12.0
       which: 7.0.0
 
-  pandoc-wasm@1.1.0(patch_hash=0e5ea8df499d47dc0d0fa098261d00f34fc66cacc1a382ef9355971fa8ae38fe):
+  pandoc-wasm@1.2.0(patch_hash=0e5ea8df499d47dc0d0fa098261d00f34fc66cacc1a382ef9355971fa8ae38fe):
     dependencies:
       '@bjorn3/browser_wasi_shim': 0.4.2
 
